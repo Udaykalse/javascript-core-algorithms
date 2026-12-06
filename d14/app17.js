@@ -1,0 +1,3 @@
+console.log([]==![]) // true
+
+// First, ![] evaluates to false because an empty array is an object, and all objects are truthy in JavaScript. That reduces the expression to [] == false. Under loose equality (==), JavaScript coerces false to 0, and converts [] to a primitive string "", which also coerces to 0. Since 0 == 0, it returns true. Using strict equality (===) avoids this coercion and returns false.
