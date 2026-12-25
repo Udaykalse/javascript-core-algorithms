@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Change image on button click</title>
+    <style>
+        img{
+            width: 50%;
+            height: 50%;
+        }
+    </style>
+  </head>
+  <body>
+    <img
+      src="https://images3.alphacoders.com/132/thumb-1920-1323165.png"
+      alt="error"
+      id="image"
+    />
+    <br />
+    <button id="btn">Change</button>
+    <script>
+      const image = document.getElementById("image");
+
+      let btn = document.getElementById("btn");
+
+      btn.addEventListener("click", () => {
+        image.src =
+          "https://images8.alphacoders.com/133/thumb-1920-1331108.jpeg";
+      });
+    </script>
+  </body>
+</html>
